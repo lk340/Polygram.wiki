@@ -7,6 +7,6 @@ Welcome to the Polygram wiki!
 + [MVP list](mvp-list)
 + [Schema](schema)
 + [Sample State](sample-state)
-+ [Front-end Routes](frontend-routes)
-+ [Back-end Routes](backend-routes)
++ [Frontend Routes](frontend-routes)
++ [Backend Routes](backend-routes)
 + [Loyd's Fullstack](backend-routes)
