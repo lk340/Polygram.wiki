@@ -47,7 +47,7 @@
 
 + `user_id` references `users`  
 + `post_id` references `posts`
-+ index on `[:post_id, :user_id], unique: true`
++ index on `[:post_id, :user_id]`
 + index on `:user_id`
 + likes belong to users
 + likes belong to posts
