@@ -30,7 +30,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `author_id` references `users`
++ `user_id` references `users`
 + index on `user_id`
 + posts belong to an author (user)
 + posts have many likes
