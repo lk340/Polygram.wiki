@@ -11,7 +11,7 @@ Polygram (Instagram clone) is a social media application that allows users to pu
 
 ### 3. Posts (01/26/2019, 2 days)
   + Logged in users can view posts.
-  + Logged in users can create posts (captions are optional).
+  + Logged in users can create posts.
   + Logged in users can delete posts.
   + Logged in users can edit existing posts.
 
