@@ -21,14 +21,13 @@ Polygram (Instagram clone) is a social media application that allows users to pu
   + The like count is displayed for each post.
 
 ### 5. Comments (01/29/2019, 2 days)
-  + Logged in users can 'comment' posts.
-  + Logged in users can edit their comments in posts.
+  + Logged in users can 'comment' on posts.
   + Logged in users can delete their comments in posts.
   + The comment count is displayed for each post.
   + When comments exceed a certain count, they become hidden (users can show all comments by clicking "View all 'x' comments".
 
 ### 6. Following and Post Feed Dashboard (01/31/2019, 1 day)
-  + Logged in users can 'follow' other users to see their profile and posts.
+  + Logged in users can 'follow' other users
   + Logged in users can see who they are following.
   + Logged in users can see who is following them.
   + Logged in users have a private dashboard that displays their posts and posts of users they are following.
